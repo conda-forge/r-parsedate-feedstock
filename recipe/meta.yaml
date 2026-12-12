@@ -3,7 +3,7 @@
 
 package:
   name: r-parsedate
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: e9b4dc74406f6eb8af447f22f5dbaabed6a94301e91e50142501c22c89871770
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
